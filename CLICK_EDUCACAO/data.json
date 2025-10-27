@@ -1,0 +1,408 @@
+{
+    "usuarios": [
+        {
+            "id": 1,
+            "email": "douglas@aluno.com",
+            "nome": "Douglas Araujo De Paula",
+            "cpf": "45898050400",
+            "telefone": "11987609867",
+            "data_nascimento": "13/02/1996",
+            "idade": 29,
+            "senha": "User@12345",
+            "tipo": "aluno",
+            "turmas": [
+                1
+            ]
+        },
+        {
+            "id": 2,
+            "email": "jose@professor.com",
+            "nome": "Jose Da Silva Carvalho",
+            "cpf": "12345678900",
+            "telefone": "11912345678",
+            "data_nascimento": "13/08/1986",
+            "idade": 39,
+            "senha": "User@12345",
+            "tipo": "professor",
+            "turmas": []
+        },
+        {
+            "id": 3,
+            "email": "julio@user.com",
+            "nome": "Julio Da Silva Sampaio",
+            "cpf": "99999999999",
+            "telefone": "1199999999",
+            "data_nascimento": "18/09/2000",
+            "idade": 25,
+            "senha": "User@12345",
+            "tipo": "aluno",
+            "turmas": [
+                1
+            ]
+        },
+        {
+            "id": 4,
+            "email": "joao@aluno.com",
+            "nome": "Joao",
+            "cpf": "00000000000",
+            "telefone": "9888888888",
+            "data_nascimento": "13/02/2003",
+            "idade": 22,
+            "senha": "User@12345",
+            "tipo": "aluno",
+            "turmas": [
+                1
+            ]
+        },
+        {
+            "id": 5,
+            "email": "paulo@aluno.com",
+            "nome": "Paulo Jose Oliveira",
+            "cpf": "44849022812",
+            "telefone": "11985986523",
+            "data_nascimento": "13/02/1996",
+            "idade": 29,
+            "senha": "User@12345",
+            "tipo": "aluno",
+            "turmas": [
+                1
+            ]
+        },
+        {
+            "id": 6,
+            "email": "roberto@alunp.com",
+            "nome": "Roberto Araujo Lima",
+            "cpf": "68755948012",
+            "telefone": "11975899934",
+            "data_nascimento": "14/05/2008",
+            "idade": 17,
+            "senha": "User@12345",
+            "tipo": "aluno",
+            "turmas": [
+                1
+            ]
+        },
+        {
+            "id": 7,
+            "email": "pamela@aluno.com",
+            "nome": "Pamela Farias Souza",
+            "cpf": "09890877650",
+            "telefone": "11934560928",
+            "data_nascimento": "20/05/1998",
+            "idade": 27,
+            "senha": "User@12345",
+            "tipo": "aluno",
+            "turmas": [
+                1
+            ]
+        },
+        {
+            "id": 8,
+            "email": "milena@aluno.com",
+            "nome": "Milena Luna Da Silva",
+            "cpf": "23100894502",
+            "telefone": "11989505530",
+            "data_nascimento": "18/09/2000",
+            "idade": 25,
+            "senha": "User@12345",
+            "tipo": "aluno",
+            "turmas": [
+                1
+            ]
+        }
+    ],
+    "turmas": [
+        {
+            "id": 1,
+            "nome": "Python modulo 01",
+            "professor": 2,
+            "alunos": [
+                1,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "conteudos": [
+                {
+                    "id": 1,
+                    "titulo": "Introdução a PYTHON",
+                    "texto": "Python é uma linguagem de programação moderna, criada por Guido van Rossum no início da década de 1990. \nSeu grande diferencial é a simplicidade da sintaxe, que permite escrever programas poderosos com poucas linhas de código. \nPor isso, Python é amplamente usada em inteligência artificial, ciência de dados, automação, segurança da informação, \ndesenvolvimento web e jogos.\n\nA filosofia de Python pode ser resumida em uma ideia: \"Códigos devem ser fáceis de ler e compreender.\"\nDiferente de muitas linguagens que exigem símbolos e palavras complicadas, Python é direta. \nUm exemplo clássico é o programa mais simples possível:\n\nprint(\"Hello, World!\")\n\nCom apenas uma linha, o código exibe uma mensagem na tela. \nO comando print() é uma função interna usada para mostrar informações ao usuário.\n\n-------------------------------------------------------------\n\nVARIÁVEIS E TIPOS DE DADOS\n\nUma variável é um espaço na memória usado para guardar um valor. \nEm Python, não é preciso declarar o tipo antes de usá-la. Por exemplo:\n\nnome = \"Douglas\"\nidade = 20\naltura = 1.78\n\nAqui, nome é uma string (texto), idade é um inteiro e altura é um float (número decimal).\nOs principais tipos de dados em Python são:\n- int → números inteiros\n- float → números decimais\n- str → textos\n- bool → valores lógicos: True ou False\n\n-------------------------------------------------------------\n\nENTRADA E SAÍDA DE DADOS\n\nPara receber informações do usuário, usamos a função input():\n\nnome = input(\"Digite seu nome: \")\nprint(\"Olá,\", nome)\n\nAqui o programa pausa, espera o usuário digitar algo e depois continua a execução.\n\n-------------------------------------------------------------\n\nOPERADORES E EXPRESSÕES\n\nPython utiliza operadores simples:\n- Aritméticos: +, -, *, /, //, %, **\n- Comparação: ==, !=, >, <, >=, <=\n- Lógicos: and, or, not\n\nEsses operadores são usados para tomadas de decisão e cálculos matemáticos.\n\n-------------------------------------------------------------\n\nESTRUTURAS CONDICIONAIS\n\nPara executar blocos diferentes de código dependendo de uma condição, usamos o comando if:\n\nidade = 18\nif idade >= 18:\n    print(\"Maior de idade\")\nelse:\n    print(\"Menor de idade\")\n\nO if analisa a condição; se for verdadeira, executa o bloco abaixo. \nSe não for, o else assume o controle. É assim que criamos decisões inteligentes dentro dos programas.\n\n-------------------------------------------------------------\n\nLAÇOS DE REPETIÇÃO\n\nÀs vezes precisamos repetir uma tarefa várias vezes. \nPara isso, existem os loops, e o mais usado é o for:\n\nfor i in range(5):\n    print(i)\n\nO código acima imprime os números de 0 a 4. \nO comando range() gera uma sequência de números. \nOutro loop comum é o while, que repete até que uma condição seja falsa.\n\n-------------------------------------------------------------\n\nLISTAS E DICIONÁRIOS\n\nUma lista é usada para armazenar vários valores dentro de uma única variável:\n\nfrutas = [\"maçã\", \"banana\", \"laranja\"]\nprint(frutas[1])  # exibe banana\n\nPodemos adicionar itens com append():\n\nfrutas.append(\"uva\")\n\nUm dicionário é parecido, mas guarda pares de chave e valor:\n\naluno = {\"nome\": \"Ana\", \"idade\": 19}\nprint(aluno[\"nome\"])  # exibe Ana\n\n-------------------------------------------------------------\n\nFUNÇÕES\n\nFunções são blocos de código reutilizáveis:\n\ndef saudacao(nome):\n    print(\"Bem-vindo,\", nome)\n\nsaudacao(\"Douglas\")\n\nA palavra-chave def cria a função, e podemos chamá-la várias vezes.\n\n-------------------------------------------------------------\n\nCOMENTÁRIOS E IDENTAÇÃO\n\nComentários são trechos ignorados pelo Python e servem para explicar o código:\n\n# Este é um comentário\n\nA identação (os espaços no início das linhas) define os blocos de código. \nEm Python, isso é obrigatório — e é o que torna o código mais organizado e limpo.\n\n-------------------------------------------------------------\n\nCONCLUSÃO\n\nPython é uma linguagem que equilibra poder e simplicidade. \nCom ela, é possível automatizar tarefas, criar sites, analisar dados ou até desenvolver jogos. \nDominar os fundamentos — variáveis, estruturas de decisão, loops, listas e funções — é o primeiro passo \npara se tornar um verdadeiro desenvolvedor.",
+                    "tipo": "texto",
+                    "data": "20/10/2025 19:25"
+                }
+            ],
+            "questionarios": [
+                {
+                    "id": 1,
+                    "titulo": "Prova 01 - Introdução a python",
+                    "perguntas": [
+                        {
+                            "texto": "O que é Python?",
+                            "alternativas": [
+                                "Um tipo de cobra",
+                                "Uma linguagem de programação",
+                                "Um sistema operacional",
+                                "Um editor de texto"
+                            ],
+                            "correta_index": 2
+                        },
+                        {
+                            "texto": "Como você imprime algo na tela em Python?",
+                            "alternativas": [
+                                "echo(\"texto\")",
+                                "print(\"texto\")",
+                                "console.log(\"texto\")",
+                                "printf(\"texto\")"
+                            ],
+                            "correta_index": 2
+                        },
+                        {
+                            "texto": "Qual dos seguintes é um tipo de dado em Python?",
+                            "alternativas": [
+                                "int",
+                                "string",
+                                "float",
+                                "Todos os anteriores"
+                            ],
+                            "correta_index": 3
+                        },
+                        {
+                            "texto": "Qual símbolo é usado para comentar uma linha em Python?",
+                            "alternativas": [
+                                "//",
+                                "#",
+                                "--",
+                                "**"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Qual é a forma correta de criar uma lista em Python?",
+                            "alternativas": [
+                                "lista = [1, 2, 3]",
+                                "lista = (1, 2, 3)"
+                            ],
+                            "correta_index": 0
+                        },
+                        {
+                            "texto": "Qual resultado de: `5 + 3 * 2`?",
+                            "alternativas": [
+                                "16",
+                                "11",
+                                "10",
+                                "8"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Como verificamos o tipo de uma variável?",
+                            "alternativas": [
+                                "typeof(var)",
+                                "type(var)",
+                                "var.type()",
+                                "typeOf(var)"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Qual é a função para receber input do usuário?",
+                            "alternativas": [
+                                "input()",
+                                "read()",
+                                "scanf()",
+                                "get()"
+                            ],
+                            "correta_index": 0
+                        },
+                        {
+                            "texto": "Como você define uma função em Python?",
+                            "alternativas": [
+                                "function nome():",
+                                "def nome():",
+                                "func nome()",
+                                "define nome():"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Qual a forma correta de criar um dicionário em Python?",
+                            "alternativas": [
+                                "d = { \"chave\": \"valor\" }",
+                                "d = [ \"chave\": \"valor\" ]",
+                                "d = ( \"chave\": \"valor\" )",
+                                "d = < \"chave\": \"valor\" >"
+                            ],
+                            "correta_index": 0
+                        }
+                    ],
+                    "notas": [
+                        {
+                            "aluno_id": 1,
+                            "nota": 7.0
+                        },
+                        {
+                            "aluno_id": 3,
+                            "nota": 6.0
+                        },
+                        {
+                            "aluno_id": 4,
+                            "nota": 7.0
+                        },
+                        {
+                            "aluno_id": 5,
+                            "nota": 6.0
+                        },
+                        {
+                            "aluno_id": 6,
+                            "nota": 3.0
+                        },
+                        {
+                            "aluno_id": 7,
+                            "nota": 3.0
+                        },
+                        {
+                            "aluno_id": 8,
+                            "nota": 5.0
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "titulo": "Introducao a python 2",
+                    "perguntas": [
+                        {
+                            "texto": "Qual operador é usado para exponenciação em Python?",
+                            "alternativas": [
+                                "^",
+                                "**",
+                                "%",
+                                "//"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Como se inicia um bloco condicional em Python?",
+                            "alternativas": [
+                                "if condição then",
+                                "if condição:",
+                                "if (condição) {}",
+                                "if condição do"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Qual é a forma correta de criar uma tupla?",
+                            "alternativas": [
+                                "tupla = [1, 2, 3]",
+                                "tupla = (1, 2, 3)",
+                                "tupla = {1, 2, 3}",
+                                "tupla = <1, 2, 3>"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Qual comando interrompe um loop em Python?",
+                            "alternativas": [
+                                "stop",
+                                "break",
+                                "exit",
+                                "continue"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Qual função converte um número em string?",
+                            "alternativas": [
+                                "str()",
+                                "int()",
+                                "float()",
+                                "string()"
+                            ],
+                            "correta_index": 0
+                        },
+                        {
+                            "texto": "Qual resultado de: `len(\"Python\")`?",
+                            "alternativas": [
+                                "4",
+                                "6",
+                                "7",
+                                "8"
+                            ],
+                            "correta_index": 1
+                        },
+                        {
+                            "texto": "Como se cria um loop que percorre uma lista?",
+                            "alternativas": [
+                                "for i in lista:",
+                                "foreach i in lista",
+                                "while i in lista:",
+                                "loop i in lista:"
+                            ],
+                            "correta_index": 0
+                        },
+                        {
+                            "texto": "Qual palavra-chave cria uma classe em Python?",
+                            "alternativas": [
+                                "class",
+                                "def"
+                            ],
+                            "correta_index": 0
+                        },
+                        {
+                            "texto": "Como você adiciona um elemento ao final de uma lista?",
+                            "alternativas": [
+                                "append()",
+                                "add()",
+                                "insert()",
+                                "push()"
+                            ],
+                            "correta_index": 0
+                        },
+                        {
+                            "texto": "Qual a saída de: `print(10 // 3)`?",
+                            "alternativas": [
+                                "3",
+                                "3.33"
+                            ],
+                            "correta_index": 0
+                        }
+                    ],
+                    "notas": [
+                        {
+                            "aluno_id": 1,
+                            "nota": 3.0
+                        },
+                        {
+                            "aluno_id": 3,
+                            "nota": 8.0
+                        },
+                        {
+                            "aluno_id": 4,
+                            "nota": 9.0
+                        },
+                        {
+                            "aluno_id": 5,
+                            "nota": 8.0
+                        },
+                        {
+                            "aluno_id": 6,
+                            "nota": 9.0
+                        },
+                        {
+                            "aluno_id": 7,
+                            "nota": 9.0
+                        },
+                        {
+                            "aluno_id": 8,
+                            "nota": 9.0
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "questionarios": []
+}
